@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Relatórios Técnicos de Segurança",
+  "description": "Sistema de processamento de itens não conformes (NC) em inspeções de segurança do trabalho para a Contek Engenharia, com análise de NRs e geração de relatórios técnicos acionáveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
